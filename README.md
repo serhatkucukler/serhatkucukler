@@ -2,7 +2,7 @@
   <img src="images/header.png" width="100%" alt="Serhat Kücükler, Claude Code tools. Ink drawing: a human hand writes on a white sheet labelled You, a robot hand writes on a separate light blue sheet labelled AI.">
 </p>
 
-20+ years in procurement. I build small tools for Claude Code that keep apart what a person wrote and what an AI guessed.
+20+ years in corporate business. I enjoy building small tools with Claude Code for everyday life that keep apart what a person wrote and what an AI guessed.
 
 <a href="https://www.linkedin.com/in/serhatkucukler/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://github.com/serhatkucukler?tab=repositories"><b>Repositories</b></a> &nbsp;·&nbsp; Vienna, Austria
 
