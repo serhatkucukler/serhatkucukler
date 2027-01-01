@@ -25,8 +25,6 @@
   </tr>
 </table>
 
-Each README starts with a table that also says why the tool might not work for you.
-
 <sub>Both are free to use under CC BY 4.0.</sub>
 
 <sub>© 2027 <a href="https://www.linkedin.com/in/serhatkucukler/">Serhat Kücükler</a> · <a href="LICENSE">CC BY 4.0</a></sub>
