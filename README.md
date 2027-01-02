@@ -23,8 +23,22 @@
       <p><sub>For Claude Code, in Turkish and English</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/serhatkucukler/wine-assistant"><picture><source media="(max-width: 600px)" srcset="images/wine-phone.png"><img src="images/wine.png" width="100%" alt="Woodcut print: under one bare bulb an open notebook lies on a table. A robot hand lifts one of three wine bottles, the other two stay in shadow. Below: My taste, not strangers' stars."></picture></a>
+      <p><a href="https://github.com/serhatkucukler/wine-assistant"><b>wine-assistant</b></a></p>
+      <p>Picks wines from a menu by your own notes, not by strangers' stars. Every wine you rate stays in a file you can read.</p>
+      <p><sub>For Claude Code, with notes in plain Markdown</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/serhatkucukler/persian-council"><picture><source media="(max-width: 600px)" srcset="images/council-phone.png"><img src="images/council.png" width="100%" alt="Woodcut print: an ancient Persian king on his throne holds a seal just above one clay tablet, under one oil lamp. On the left an adviser staggers and spills a cup of wine, on the right another stands upright with an open hand. Below: One decision, heard drunk and sober."></picture></a>
+      <p><a href="https://github.com/serhatkucukler/persian-council"><b>persian-council</b></a></p>
+      <p>Argues one hard decision twice, drunk and sober. Eight voices, one report, and it says who was overruled.</p>
+      <p><sub>For Claude Code. Nobody has to drink anything.</sub></p>
+    </td>
+  </tr>
 </table>
 
-<sub>Both are free to use under CC BY 4.0.</sub>
+<sub>All four are free to use under CC BY 4.0.</sub>
 
 <sub>© 2027 <a href="https://www.linkedin.com/in/serhatkucukler/">Serhat Kücükler</a> · <a href="LICENSE">CC BY 4.0</a></sub>
